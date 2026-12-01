@@ -10,7 +10,7 @@
 // insertion-ordered maps fed by the batch stream. All amounts are handled in lamports
 // (bigint) at the wire and in SOL (number) for decisions.
 
-import { LAMPORTS_PER_SOL, runBot, type Batch, type BotState, type OrderInput, type Pubkey } from './vendor/makefun-bot.ts';
+import { runBot, type Batch, type BotState, type OrderInput, type Pubkey } from './vendor/makefun-bot.ts';
 
 const LAMPORTS = 1_000_000_000; // lamports per SOL, as a number
 const CURVE_FEE = 0.0125; // ~1.25% taken by the curve on each side of a trade
